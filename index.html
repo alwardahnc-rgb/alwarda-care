@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">الوردة البيضاء للخدمات الطبية والتمريض المنزلي | عمّان والأردن 24/7</title>
+  <meta id="page-desc" name="description" content="خدمات تمريض منزلي 24 ساعة في عمّان والزرقاء والسلط ومادبا: مناوبات 8 و12 و24 ساعة، رعاية كبار السن، تمارين رياضية للمسنين، العناية بالجروح، أجهزة الأكسجين والأسرة الطبية، وزيارات الطبيب والعلاج الطبيعي والمختبر." />
+  <meta name="keywords" content="تمريض منزلي عمّان, الوردة البيضاء, ممرض منزلي الأردن, رعاية كبار السن, تمارين رياضية لكبار السن, أجهزة أكسجين عمّان, سرير طبي للإيجار, الجبيهة, الرشيد" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="الوردة البيضاء للخدمات الطبية والتمريض المنزلي" />
+  <meta property="og:description" content="تمريض منزلي ورعاية كبار السن وتأجير وبيع الأجهزة الطبية 24/7 في عمّان، الزرقاء، السلط، ومادبا." />
+  <meta property="og:image" content="assets/hero-care.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231a5f61'/%3E%3Cpath d='M32 14c5 6 12 9 12 18a12 12 0 0 1-24 0c0-9 7-12 12-18z' fill='%23ffffff' opacity='.95'/%3E%3Cpath d='M32 23v18M23 32h18' stroke='%231a5f61' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet (Free Interactive Map, no API key required) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data for Google Search / Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "الوردة البيضاء للخدمات الطبية والتمريض المنزلي",
+    "alternateName": "Al Warda Al Baeda for Medical Services & Home Nursing",
+    "telephone": "+962799456382",
+    "email": "alwarda.hnc@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "الجبيهة - الرشيد - عمارة اللوزي",
+      "addressLocality": "عمّان",
+      "addressCountry": "JO"
+    },
+    "areaServed": ["عمّان", "الزرقاء", "السلط", "مادبا"],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">انتقل إلى المحتوى</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="الوردة البيضاء">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <path d="M16 4C19.5 8.5 24 11 24 17.5C24 22.1944 20.4183 26 16 26C11.5817 26 8 22.1944 8 17.5C8 11 12.5 8.5 16 4Z" fill="white" fill-opacity="0.95"/>
+            <path d="M16 12V22M11 17H21" stroke="#1a5f61" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandShort">الوردة البيضاء</span>
+          <span class="brand-sub" data-i18n="brandTag">للخدمات الطبية والتمريض المنزلي</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="القائمة الرئيسية">
+        <a href="#services" class="nav-link" data-i18n="navServices">خدماتنا</a>
+        <a href="#equipment" class="nav-link" data-i18n="navEquipment">الأجهزة والعناية</a>
+        <a href="#booking" class="nav-link" data-i18n="navBooking">احجز بالخريطة</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">موقعنا وتواصلنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">EN</button>
+        <a href="tel:+962799456382" class="btn btn-primary btn-sm header-call-btn">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span data-i18n="callNow">اتصل الآن</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-eyebrow" data-i18n="heroEyebrow">الوردة البيضاء للخدمات الطبية والتمريض المنزلي</span>
+          <h1 class="hero-title" data-i18n="heroTitle">رعاية تمريضية وطبية موثوقة في راحة منزلك</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            نوفر كادراً تمريضياً مؤهلاً على مدار الساعة لخدمة مرضاكم وكبار السن، مع توفير أجهزة الأكسجين والأسرة الطبية والمستلزمات الصحية في عمّان والزرقاء والسلط ومادبا.
+          </p>
+          <div class="hero-cta">
+            <a href="#booking" class="btn btn-primary btn-lg" id="hero-book-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span data-i18n="heroCtaBook">احجز زيارة أو جهاز بالخريطة</span>
+            </a>
+            <a href="https://wa.me/962799456382" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" id="hero-wa-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.96 1.38-.5.07-1.13.1-1.83-.11-.42-.14-.97-.31-1.66-.61-2.92-1.26-4.82-4.2-4.96-4.4-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span data-i18n="heroCtaWa">واتساب مباشر</span>
+            </a>
+          </div>
+          <div class="hero-facts">
+            <div class="hero-fact">
+              <span class="hero-fact-label" data-i18n="factHoursLabel">ساعات العمل</span>
+              <span class="hero-fact-value" data-i18n="factHoursVal">24 ساعة / 7 أيام</span>
+            </div>
+            <div class="hero-fact">
+              <span class="hero-fact-label" data-i18n="factBaseLabel">المقر الرئيسي</span>
+              <span class="hero-fact-value" data-i18n="factBaseVal">الجبيهة – الرشيد، عمّان</span>
+            </div>
+            <div class="hero-fact">
+              <span class="hero-fact-label" data-i18n="factPhoneLabel">الهاتف المباشر</span>
+              <span class="hero-fact-value" dir="ltr">079 945 6382</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img src="assets/hero-care.jpg" alt="ممرضة منزلية تعتني بمريض مسن في المنزل" width="1200" height="900" loading="eager" />
+          </div>
+          <div class="hero-caption">
+            <span data-i18n="heroCaption">نغطي عمّان، الزرقاء، السلط، ومادبا</span>
+            <a href="#booking" data-i18n="heroCheckArea">تحقق من منطقتك ←</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="servicesKicker">خدماتنا الطبية والمنزلية</span>
+          <h2 class="section-title" data-i18n="servicesTitle">كل ما يحتاجه المريض في بيته بأمان واهتمام</h2>
+          <p class="section-desc" data-i18n="servicesDesc">اختر الخدمة المناسبة لطلبها مباشرة عبر نموذج الحجز وتحديد موقعك على الخريطة.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="s1Title">تمريض منزلي ومناوبات</h3>
+            <p class="service-text" data-i18n="s1Desc">مناوبات مرنة (8، 12، أو 24 ساعة) وزيارات تمريضية سريعة لقياس العلامات الحيوية وإعطاء الأدوية ومتابعة الحالة.</p>
+            <button type="button" class="service-action" data-select-service="nursing">
+              <span data-i18n="requestService">اطلب الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="s2Title">رعاية كبار السن ومرافقة المرضى</h3>
+            <p class="service-text" data-i18n="s2Desc">عناية يومية شاملة لكبار السن وذوي الاحتياجات الخاصة، مع مرافقة مريحة وآمنة في المنزل وأثناء مراجعات المستشفى.</p>
+            <button type="button" class="service-action" data-select-service="elderly">
+              <span data-i18n="requestService">اطلب الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="s3Title">العناية بالجروح والحقن والمحاليل</h3>
+            <p class="service-text" data-i18n="s3Desc">غيار الجروح والقدم السكري والتقرحات، إعطاء الحقن الوريدية والعضلية، تركيب المحاليل الوريدية والقسطرة البولية.</p>
+            <button type="button" class="service-action" data-select-service="wounds">
+              <span data-i18n="requestService">اطلب الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M6 8H5a4 4 0 0 0 0 8h1"/><path d="M8 12h8"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="s4Title">أجهزة الأكسجين والأسرة الطبية</h3>
+            <p class="service-text" data-i18n="s4Desc">بيع وتأجير أجهزة توليد الأكسجين والأسرة الطبية الكهربائية ومستلزمات العناية المنزلية والتقويمية مع توصيل وتركيب.</p>
+            <button type="button" class="service-action" data-select-service="equipment">
+              <span data-i18n="requestService">اطلب الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="s5Title">طبيب منزلي وعلاج طبيعي ومختبر</h3>
+            <p class="service-text" data-i18n="s5Desc">تنسيق زيارات طبيب منزلي، جلسات علاج طبيعي وتأهيل بعد العمليات، وسحب عينات المختبر مباشرة من منزلكم.</p>
+            <button type="button" class="service-action" data-select-service="doctor">
+              <span data-i18n="requestService">اطلب الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2"/><path d="M7 20l3-7 2 3 2-3 3 7"/><path d="M5 12c2.5-1.5 4.5-2 7-2s4.5.5 7 2"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="s6Title">تمارين رياضية لكبار السن</h3>
+            <p class="service-text" data-i18n="s6Desc">برامج حركة وتمارين خفيفة وآمنة بإشراف متخصص لمساعدة كبار السن على تحسين المرونة والتوازن والنشاط اليومي.</p>
+            <button type="button" class="service-action" data-select-service="exercise">
+              <span data-i18n="requestService">اطلب الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Spotlights -->
+    <section class="section" id="equipment">
+      <div class="container spotlight-stack">
+        <div class="spotlight reveal">
+          <div class="spotlight-media">
+            <img src="assets/medical-equipment.jpg" alt="سرير طبي كهربائي وجهاز أكسجين منزلي في غرفة مريحة" width="1200" height="900" loading="eager" />
+          </div>
+          <div class="spotlight-body">
+            <span class="section-kicker" data-i18n="eqKicker">الأجهزة والمستلزمات الطبية</span>
+            <h3 data-i18n="eqTitle">تجهيز منزلك بالأكسجين والأسرة الطبية بسرعة</h3>
+            <p data-i18n="eqDesc">
+              عند حاجة مريضك لجهاز أكسجين أو سرير طبي في البيت، نسهل عليك الأمر بتوفير خيارات للبيع أو التأجير مع التوصيل والتركيب والشرح الكامل لطريقة الاستخدام.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="eqPoint1">أجهزة أكسجين منزلية ومحمولة للبيع والتأجير</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="eqPoint2">أسرة طبية كهربائية وفرشات طبية مانعة للتقرحات</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="eqPoint3">مستلزمات طبية وتقويمية وتوصيل لعمّان والمحافظات القريبة</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-select-service="equipment" data-i18n="eqCta">اطلب جهازاً طبياً الآن</button>
+          </div>
+        </div>
+
+        <div class="spotlight reverse reveal">
+          <div class="spotlight-media">
+            <img src="assets/senior-exercise.jpg" alt="أخصائية تساعد سيدة مسنة على تمارين إطالة خفيفة في المنزل" width="1200" height="900" loading="eager" />
+          </div>
+          <div class="spotlight-body">
+            <span class="section-kicker" data-i18n="exKicker">نشاط وصحة لكبار السن</span>
+            <h3 data-i18n="exTitle">تمارين رياضية آمنة وممتعة لكبار السن في المنزل</h3>
+            <p data-i18n="exDesc">
+              الحركة المنتظمة تحافظ على استقلالية كبير السن وتحسّن مزاجه ونشاطه. نقدم جلسات تمارين منزلية مخصصة حسب قدرة كل شخص وبإشراف داعم ومشجع.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="exPoint1">تمارين مرونة وإطالة خفيفة وآمنة للمفاصل</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="exPoint2">تدريبات توازن وتقوية العضلات لتقليل مخاطر السقوط</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="exPoint3">تُنفذ بخصوصية تامة وراحة كاملة داخل البيت</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-outline" data-select-service="exercise" data-i18n="exCta">احجز جلسة تمارين منزلية</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="stepsKicker">خطوات بسيطة</span>
+          <h2 class="section-title" data-i18n="stepsTitle">كيف تصلكم خدمتنا؟</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-item reveal">
+            <div class="step-num">01</div>
+            <h3 class="step-title" data-i18n="step1Title">حدد الخدمة وموقعك على الخريطة</h3>
+            <p class="step-text" data-i18n="step1Desc">اختر نوع الرعاية أو الجهاز وضع الدبوس على موقع المنزل أو اضغط زر تحديد موقعي تلقائياً.</p>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-num">02</div>
+            <h3 class="step-title" data-i18n="step2Title">أرسل الطلب مباشرة عبر واتساب</h3>
+            <p class="step-text" data-i18n="step2Desc">تُجهَّز رسالتك تلقائياً مع رابط موقعك الدقيق على خرائط جوجل لنرد عليك بسرعة ونؤكد التفاصيل.</p>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-num">03</div>
+            <h3 class="step-title" data-i18n="step3Title">وصول الكادر أو الجهاز لمنزلك</h3>
+            <p class="step-text" data-i18n="step3Desc">يصلكم الفريق المختص أو الجهاز المطلوب إلى باب البيت في الوقت المتفق عليه مع متابعة مستمرة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Map Booking -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="bookKicker">الحجز الذكي ومناطق التغطية</span>
+          <h2 class="section-title" data-i18n="bookTitle">حدد موقعك على الخريطة واحجز زيارتك</h2>
+          <p class="section-desc" data-i18n="bookDesc">نخدم عمّان، الزرقاء، السلط، ومادبا على مدار 24 ساعة. عند إرسال الطلب سيُرفق رابط موقعك مباشرة ليفتح على Google Maps.</p>
+        </div>
+
+        <div class="booking-grid reveal">
+          <!-- Map Panel -->
+          <div class="map-panel">
+            <div class="map-toolbar">
+              <div class="city-chips" role="group" aria-label="اختر المنطقة">
+                <button type="button" class="city-chip active" data-city="amman" data-i18n="cityAmman">عمّان (الجبيهة)</button>
+                <button type="button" class="city-chip" data-city="zarqa" data-i18n="cityZarqa">الزرقاء</button>
+                <button type="button" class="city-chip" data-city="salt" data-i18n="citySalt">السلط</button>
+                <button type="button" class="city-chip" data-city="madaba" data-i18n="cityMadaba">مادبا</button>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" id="locate-btn">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>
+                </svg>
+                <span data-i18n="locateMe">موقعي الحالي</span>
+              </button>
+            </div>
+
+            <div id="booking-map" class="booking-map" aria-label="خريطة تحديد موقع الزيارة ومناطق التغطية"></div>
+
+            <p class="map-hint" data-i18n="mapHint">اضغط على أي مكان في الخريطة أو اسحب الدبوس لتحديد موقع المنزل بدقة.</p>
+
+            <div class="coverage-status" id="coverage-status" role="status" aria-live="polite">
+              <span id="coverage-message">ضمن نطاق التغطية: عمّان (حوالي 0 كم من المقر الرئيسي)</span>
+              <span class="coverage-coords" id="coverage-coords">32.0225, 35.8640</span>
+            </div>
+
+            <div class="map-links-row">
+              <a id="pin-gmaps-link" class="btn btn-outline btn-sm" href="https://www.google.com/maps?q=32.0225,35.8640" target="_blank" rel="noopener noreferrer" data-i18n="openPinGmaps">معاينة الدبوس في Google Maps</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D8%A9+%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9+%D9%88%D8%A7%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B6+%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A+%D8%A7%D9%84%D8%AC%D8%A8%D9%8A%D9%87%D8%A9+%D8%B9%D9%85%D8%A7%D9%86" target="_blank" rel="noopener noreferrer" data-i18n="openHqGmaps">موقع المقر في Google Maps</a>
+            </div>
+          </div>
+
+          <!-- Form Panel -->
+          <form class="form-panel" id="booking-form" novalidate>
+            <h3 data-i18n="formTitle">تفاصيل الطلب</h3>
+            <p class="form-subtitle" data-i18n="formSubtitle">املأ البيانات وسنحوّل الطلب فوراً إلى رسالة واتساب مرتبة وجاهزة للإرسال.</p>
+
+            <div class="field-group">
+              <label for="service-select" class="field-label" data-i18n="labelService">نوع الخدمة المطلوبة</label>
+              <select id="service-select" name="service" class="field-control">
+                <option value="nursing" data-i18n="optNursing">تمريض منزلي ومناوبات (8 / 12 / 24 ساعة أو زيارة سريعة)</option>
+                <option value="elderly" data-i18n="optElderly">رعاية كبار السن ومرافقة المرضى</option>
+                <option value="wounds" data-i18n="optWounds">العناية بالجروح والحقن والمحاليل والقسطرة</option>
+                <option value="equipment" data-i18n="optEquipment">بيع أو تأجير أجهزة أكسجين / أسرة طبية / مستلزمات</option>
+                <option value="doctor" data-i18n="optDoctor">زيارة طبيب منزلي / علاج طبيعي / سحب عينات مختبر</option>
+                <option value="exercise" data-i18n="optExercise">تمارين رياضية لكبار السن</option>
+              </select>
+            </div>
+
+            <div class="field-group" id="shift-group">
+              <label for="shift-select" class="field-label" data-i18n="labelShift">نظام التمريض / المدة</label>
+              <select id="shift-select" name="shift" class="field-control">
+                <option value="visit" data-i18n="shiftVisit">زيارة تمريضية سريعة</option>
+                <option value="8h" data-i18n="shift8">مناوبة 8 ساعات</option>
+                <option value="12h" data-i18n="shift12">مناوبة 12 ساعة</option>
+                <option value="24h" data-i18n="shift24">مناوبة / إقامة 24 ساعة</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="patient-name" class="field-label" data-i18n="labelName">الاسم</label>
+                <input type="text" id="patient-name" name="name" class="field-control" placeholder="مثال: أحمد علي" data-i18n-placeholder="phName" autocomplete="name" />
+              </div>
+              <div class="field-group">
+                <label for="patient-phone" class="field-label" data-i18n="labelPhone">رقم الهاتف</label>
+                <input type="tel" id="patient-phone" name="phone" class="field-control" placeholder="079XXXXXXX" dir="ltr" autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="address-note" class="field-label" data-i18n="labelAddress">الحي / أقرب معلم / رقم البناية</label>
+              <input type="text" id="address-note" name="address" class="field-control" placeholder="مثال: الجبيهة – قرب دوار المنهل، عمارة 12" data-i18n-placeholder="phAddress" />
+            </div>
+
+            <div class="field-group">
+              <label for="order-notes" class="field-label" data-i18n="labelNotes">ملاحظات إضافية (اختياري)</label>
+              <textarea id="order-notes" name="notes" class="field-control" placeholder="اذكر حالة المريض باختصار أو نوع الجهاز المطلوب..." data-i18n-placeholder="phNotes"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-whatsapp btn-full btn-lg">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.96 1.38-.5.07-1.13.1-1.83-.11-.42-.14-.97-.31-1.66-.61-2.92-1.26-4.82-4.2-4.96-4.4-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+                <span data-i18n="submitWa">إرسال الطلب مع الموقع عبر واتساب</span>
+              </button>
+              <div class="form-secondary-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="email-order-btn" data-i18n="sendEmail">إرسال بالبريد الإلكتروني</button>
+                <button type="button" class="btn btn-outline btn-sm" id="copy-order-btn" data-i18n="copyOrder">نسخ ملخص الطلب</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Google Maps Embed -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="contactKicker">المقر الرئيسي والتواصل</span>
+          <h2 class="section-title" data-i18n="contactTitle">تواصل معنا في أي وقت على مدار 24 ساعة</h2>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-card">
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label" data-i18n="cAddrLabel">العنوان</span>
+                  <span class="contact-item-value" data-i18n="cAddrVal">عمّان – الجبيهة، حي الرشيد، عمارة اللوزي</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label" data-i18n="cPhoneLabel">الهاتف وواتساب</span>
+                  <a href="tel:+962799456382" class="contact-item-value" dir="ltr">+962 79 945 6382</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label" data-i18n="cEmailLabel">البريد الإلكتروني</span>
+                  <a href="mailto:alwarda.hnc@gmail.com" class="contact-item-value" dir="ltr">alwarda.hnc@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label" data-i18n="cHoursLabel">أوقات العمل</span>
+                  <span class="contact-item-value" data-i18n="cHoursVal">خدمة 24 ساعة طوال أيام الأسبوع</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label" data-i18n="cAreasLabel">مناطق التغطية</span>
+                  <span class="contact-item-value" data-i18n="cAreasVal">عمّان · الزرقاء · السلط · مادبا</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-buttons">
+              <a href="tel:+962799456382" class="btn btn-primary" data-i18n="callNow">اتصل الآن</a>
+              <a href="https://wa.me/962799456382" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n="waBtn">محادثة واتساب</a>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=%D8%A7%D9%84%D8%AC%D8%A8%D9%8A%D9%87%D8%A9+%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF+%D8%B9%D9%85%D8%A7%D9%86" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="directionsBtn">الاتجاهات على الخريطة</a>
+            </div>
+          </div>
+
+          <div class="gmap-frame-wrap">
+            <iframe
+              title="موقع الوردة البيضاء في الجبيهة الرشيد عمّان"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Al%20Jubeiha%20Al%20Rasheed%20Amman%20Jordan&t=&z=14&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                <path d="M16 4C19.5 8.5 24 11 24 17.5C24 22.1944 20.4183 26 16 26C11.5817 26 8 22.1944 8 17.5C8 11 12.5 8.5 16 4Z" fill="white" fill-opacity="0.95"/>
+                <path d="M16 12V22M11 17H21" stroke="#133e40" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-i18n="brandFull">الوردة البيضاء للخدمات الطبية والتمريض المنزلي</span>
+              <span class="brand-sub" data-i18n="cHoursVal">خدمة 24 ساعة طوال أيام الأسبوع</span>
+            </span>
+          </a>
+          <p class="footer-about" data-i18n="footerAbout">
+            رعاية تمريضية وطبية منزلية بإنسانية ومهنية عالية، مع توفير الأجهزة والمستلزمات الطبية في عمّان والزرقاء والسلط ومادبا.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footerLinksTitle">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#services" data-i18n="navServices">خدماتنا</a></li>
+            <li><a href="#equipment" data-i18n="navEquipment">الأجهزة والعناية</a></li>
+            <li><a href="#booking" data-i18n="navBooking">احجز بالخريطة</a></li>
+            <li><a href="#contact" data-i18n="navContact">موقعنا وتواصلنا</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footerContactTitle">تواصل مباشر</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+962799456382" dir="ltr">+962 79 945 6382</a></li>
+            <li><a href="mailto:alwarda.hnc@gmail.com" dir="ltr">alwarda.hnc@gmail.com</a></li>
+            <li data-i18n="cAddrVal">عمّان – الجبيهة، حي الرشيد، عمارة اللوزي</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="copyright">© 2026 الوردة البيضاء للخدمات الطبية والتمريض المنزلي. جميع الحقوق محفوظة.</span>
+        <span data-i18n="footerAreas">نخدم: عمّان · الزرقاء · السلط · مادبا</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/962799456382" target="_blank" rel="noopener noreferrer" class="fab-whatsapp" aria-label="تواصل عبر واتساب">
+    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.96 1.38-.5.07-1.13.1-1.83-.11-.42-.14-.97-.31-1.66-.61-2.92-1.26-4.82-4.2-4.96-4.4-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span data-i18n="fabWa">واتساب 24/7</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
