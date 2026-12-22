@@ -7,14 +7,14 @@
 const PHONE_INTL = "962799456382";
 const EMAIL_ADDR = "alwarda.hnc@gmail.com";
 
-// Shmeisani, Amman HQ
+// Shmeisani (near The Specialty Hospital), Amman HQ
 const HQ = {
-  lat: 31.969,
-  lng: 35.9016,
+  lat: 31.9786,
+  lng: 35.9006,
 };
 
 const SERVICE_HUBS = [
-  { key: "amman", lat: 31.969, lng: 35.9016, radiusKm: 20, zoom: 12, ar: "عمّان", en: "Amman" },
+  { key: "amman", lat: 31.9786, lng: 35.9006, radiusKm: 20, zoom: 12, ar: "عمّان", en: "Amman" },
   { key: "zarqa", lat: 32.0728, lng: 36.088, radiusKm: 14, zoom: 12, ar: "الزرقاء", en: "Zarqa" },
   { key: "salt", lat: 32.0392, lng: 35.7272, radiusKm: 12, zoom: 12, ar: "السلط", en: "As-Salt" },
   { key: "madaba", lat: 31.7197, lng: 35.7939, radiusKm: 12, zoom: 12, ar: "مادبا", en: "Madaba" },
@@ -135,7 +135,7 @@ const I18N = {
     contactKicker: "المقر الرئيسي والتواصل",
     contactTitle: "تواصل معنا في أي وقت على مدار 24 ساعة",
     cAddrLabel: "المقر الرئيسي",
-    cAddrVal: "الشميساني، عمّان، الأردن",
+    cAddrVal: "الشميساني – قرب المستشفى التخصصي، عمّان، الأردن",
     cPhoneLabel: "الرقم الرئيسي وواتساب",
     cEmailLabel: "البريد الإلكتروني",
     cHoursLabel: "أوقات العمل والترخيص",
@@ -146,12 +146,12 @@ const I18N = {
     directionsBtn: "الاتجاهات على الخريطة",
     footerLinksTitle: "روابط سريعة",
     footerContactTitle: "تواصل مباشر",
-    footerLicense: "الشميساني، عمّان • مرخصة من وزارة الصحة الأردنية",
+    footerLicense: "الشميساني – قرب المستشفى التخصصي، عمّان • مرخصة من وزارة الصحة الأردنية",
     footerAbout: "رعاية تمريضية وطبية منزلية بإنسانية ومهنية عالية، مع توفير الأجهزة والمستلزمات الطبية في جميع مناطق عمّان والمحافظات القريبة.",
     copyright: "© 2026 شركة الوردة البيضاء للخدمات الطبية والتمريض المنزلي (شركة القاق والذيبة ومطر).",
     footerAreas: "نخدم: عمّان · الزرقاء · السلط · مادبا",
     fabWa: "واتساب 24/7",
-    hqPopup: "المقر الرئيسي: شركة الوردة البيضاء (الشميساني – عمّان)",
+    hqPopup: "المقر الرئيسي: شركة الوردة البيضاء (الشميساني – قرب المستشفى التخصصي)",
     pinPopup: "موقع الزيارة المختار",
     covInside: (city, km) => `ضمن نطاق التغطية: ${city} (حوالي ${km} كم من المقر الرئيسي)`,
     covOutside: (km) => `خارج النطاق الأساسي (${km} كم من عمّان) — أرسل الطلب وسنؤكد الإمكانية مباشرة`,
@@ -277,7 +277,7 @@ const I18N = {
     contactKicker: "Headquarters & Contact",
     contactTitle: "Reach us anytime — open 24/7",
     cAddrLabel: "Headquarters",
-    cAddrVal: "Shmeisani, Amman, Jordan",
+    cAddrVal: "Shmeisani – near The Specialty Hospital, Amman, Jordan",
     cPhoneLabel: "Main Line & WhatsApp",
     cEmailLabel: "Email",
     cHoursLabel: "Hours & Licensing",
@@ -288,12 +288,12 @@ const I18N = {
     directionsBtn: "Get Directions",
     footerLinksTitle: "Quick Links",
     footerContactTitle: "Direct Contact",
-    footerLicense: "Shmeisani, Amman • Licensed by Jordan Ministry of Health",
+    footerLicense: "Shmeisani – near The Specialty Hospital, Amman • Licensed by Jordan Ministry of Health",
     footerAbout: "Compassionate, professional home nursing and medical services, plus oxygen and supportive medical equipment across Amman and nearby governorates.",
     copyright: "© 2026 Al Warda Al Baeda for Medical Services & Home Nursing (Al-Qaq, Al-Theebeh & Matar Co.).",
     footerAreas: "Serving: Amman · Zarqa · As-Salt · Madaba",
     fabWa: "WhatsApp 24/7",
-    hqPopup: "HQ: Al Warda Al Baeda (Shmeisani, Amman)",
+    hqPopup: "HQ: Al Warda Al Baeda (Shmeisani – near The Specialty Hospital)",
     pinPopup: "Selected Visit Location",
     covInside: (city, km) => `Within coverage area: ${city} (~${km} km from HQ)`,
     covOutside: (km) => `Outside primary zones (${km} km from Amman) — send your request and we will confirm availability`,
