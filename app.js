@@ -1,18 +1,20 @@
 /* =====================================================================
-   الوردة البيضاء للخدمات الطبية والتمريض المنزلي
+   شركة الوردة البيضاء للتمريض المنزلي ورعاية كبار السن
+   (شركة القاق والذيبة ومطر)
    Bilingual AR/EN controller + Interactive Coverage & Booking Map
    ===================================================================== */
 
 const PHONE_INTL = "962799456382";
 const EMAIL_ADDR = "alwarda.hnc@gmail.com";
 
+// Shmeisani, Amman HQ
 const HQ = {
-  lat: 32.0225,
-  lng: 35.864,
+  lat: 31.969,
+  lng: 35.9016,
 };
 
 const SERVICE_HUBS = [
-  { key: "amman", lat: 32.0225, lng: 35.864, radiusKm: 18, zoom: 12, ar: "عمّان", en: "Amman" },
+  { key: "amman", lat: 31.969, lng: 35.9016, radiusKm: 20, zoom: 12, ar: "عمّان", en: "Amman" },
   { key: "zarqa", lat: 32.0728, lng: 36.088, radiusKm: 14, zoom: 12, ar: "الزرقاء", en: "Zarqa" },
   { key: "salt", lat: 32.0392, lng: 35.7272, radiusKm: 12, zoom: 12, ar: "السلط", en: "As-Salt" },
   { key: "madaba", lat: 31.7197, lng: 35.7939, radiusKm: 12, zoom: 12, ar: "مادبا", en: "Madaba" },
@@ -20,59 +22,73 @@ const SERVICE_HUBS = [
 
 const I18N = {
   ar: {
-    pageTitle: "الوردة البيضاء للخدمات الطبية والتمريض المنزلي | عمّان والأردن 24/7",
-    pageDesc: "خدمات تمريض منزلي 24 ساعة في عمّان والزرقاء والسلط ومادبا: مناوبات 8 و12 و24 ساعة، رعاية كبار السن، تمارين رياضية للمسنين، العناية بالجروح، أجهزة الأكسجين والأسرة الطبية، وزيارات الطبيب والعلاج الطبيعي والمختبر.",
+    pageTitle: "شركة الوردة البيضاء للتمريض المنزلي ورعاية كبار السن | الشميساني – عمّان 24/7",
+    pageDesc: "شركة الوردة البيضاء للخدمات الطبية والتمريض المنزلي ورعاية كبار السن (شركة القاق والذيبة ومطر) – مرخصة من وزارة الصحة الأردنية. مقرنا الشميساني، عمّان، خدمة 24/7 في جميع مناطق عمّان والمحافظات القريبة.",
     skip: "انتقل إلى المحتوى",
     brandShort: "الوردة البيضاء",
-    brandFull: "الوردة البيضاء للخدمات الطبية والتمريض المنزلي",
-    brandTag: "للخدمات الطبية والتمريض المنزلي",
+    brandFull: "شركة الوردة البيضاء للتمريض المنزلي ورعاية كبار السن",
+    brandTag: "للتمريض المنزلي ورعاية كبار السن",
     navServices: "خدماتنا",
-    navEquipment: "الأجهزة والعناية",
+    navEquipment: "التأهيل والأجهزة",
+    navTeam: "الإدارة والفريق",
     navBooking: "احجز بالخريطة",
-    navContact: "موقعنا وتواصلنا",
+    navContact: "تواصل معنا",
     callNow: "اتصل الآن",
-    heroEyebrow: "الوردة البيضاء للخدمات الطبية والتمريض المنزلي",
-    heroTitle: "رعاية تمريضية وطبية موثوقة في راحة منزلك",
-    heroLead: "نوفر كادراً تمريضياً مؤهلاً على مدار الساعة لخدمة مرضاكم وكبار السن، مع توفير أجهزة الأكسجين والأسرة الطبية والمستلزمات الصحية في عمّان والزرقاء والسلط ومادبا.",
+    heroEyebrow: "مرخصة من وزارة الصحة الأردنية · خدمة 24/7",
+    heroTitle: "شركة الوردة البيضاء للتمريض المنزلي ورعاية كبار السن",
+    heroLead: "رعاية تمريضية متخصصة ورحيمة لكبار السن والمرضى في راحة منازلهم، على يد كادر طبي وتمريضي ذي خبرة عالية بإدارة متخصصة من الشميساني إلى جميع مناطق عمّان والمحافظات القريبة.",
     heroCtaBook: "احجز زيارة أو جهاز بالخريطة",
     heroCtaWa: "واتساب مباشر",
     factHoursLabel: "ساعات العمل",
     factHoursVal: "24 ساعة / 7 أيام",
     factBaseLabel: "المقر الرئيسي",
-    factBaseVal: "الجبيهة – الرشيد، عمّان",
-    factPhoneLabel: "الهاتف المباشر",
-    heroCaption: "نغطي عمّان، الزرقاء، السلط، ومادبا",
+    factBaseVal: "الشميساني، عمّان",
+    factPhoneLabel: "الرقم الرئيسي",
+    heroCaption: "نغطي جميع مناطق عمّان، الزرقاء، السلط، ومادبا",
     heroCheckArea: "تحقق من منطقتك ←",
-    servicesKicker: "خدماتنا الطبية والمنزلية",
-    servicesTitle: "كل ما يحتاجه المريض في بيته بأمان واهتمام",
+    servicesKicker: "خدماتنا الطبية والتمريضية",
+    servicesTitle: "رعاية منزلية متكاملة على مدار الساعة",
     servicesDesc: "اختر الخدمة المناسبة لطلبها مباشرة عبر نموذج الحجز وتحديد موقعك على الخريطة.",
     requestService: "اطلب الخدمة",
-    s1Title: "تمريض منزلي ومناوبات",
-    s1Desc: "مناوبات مرنة (8، 12، أو 24 ساعة) وزيارات تمريضية سريعة لقياس العلامات الحيوية وإعطاء الأدوية ومتابعة الحالة.",
+    s1Title: "التمريض المنزلي (24/7)",
+    s1Desc: "مناوبات مرنة (8، 12، أو 24 ساعة) وزيارات سريعة لمتابعة العلامات الحيوية، تنظيم الأدوية، رعاية الجروح والتقرحات، ومتابعة الحالات المزمنة وما بعد العمليات.",
     s2Title: "رعاية كبار السن ومرافقة المرضى",
-    s2Desc: "عناية يومية شاملة لكبار السن وذوي الاحتياجات الخاصة، مع مرافقة مريحة وآمنة في المنزل وأثناء مراجعات المستشفى.",
-    s3Title: "العناية بالجروح والحقن والمحاليل",
-    s3Desc: "غيار الجروح والقدم السكري والتقرحات، إعطاء الحقن الوريدية والعضلية، تركيب المحاليل الوريدية والقسطرة البولية.",
+    s2Desc: "مرافقة ورعاية شاملة لكبار السن باهتمام وأمان مع الحفاظ على الكرامة والراحة النفسية والجسدية في المنزل وأثناء المراجعات الطبية.",
+    s3Title: "العلاج الوريدي والحقن والعناية بالجروح",
+    s3Desc: "إعطاء الإبر والمحاليل الوريدية بإشراف مباشر من كادر تمريضي متخصص في العلاج الوريدي والحقن، بالإضافة لغيار الجروح والقسطرة البولية.",
     s4Title: "أجهزة الأكسجين والأسرة الطبية",
-    s4Desc: "بيع وتأجير أجهزة توليد الأكسجين والأسرة الطبية الكهربائية ومستلزمات العناية المنزلية والتقويمية مع توصيل وتركيب.",
+    s4Desc: "بيع وتأجير أجهزة توليد الأكسجين والأسرة الطبية الكهربائية ومستلزمات العناية المنزلية والتقويمية مع التوصيل والتركيب في المنزل.",
     s5Title: "طبيب منزلي وعلاج طبيعي ومختبر",
     s5Desc: "تنسيق زيارات طبيب منزلي، جلسات علاج طبيعي وتأهيل بعد العمليات، وسحب عينات المختبر مباشرة من منزلكم.",
-    s6Title: "تمارين رياضية لكبار السن",
-    s6Desc: "برامج حركة وتمارين خفيفة وآمنة بإشراف متخصص لمساعدة كبار السن على تحسين المرونة والتوازن والنشاط اليومي.",
+    s6Title: "إعادة التأهيل والتمارين التكيفية",
+    s6Desc: "جلسات تأهيل بدني، مساج علاجي، وتمارين تكيفية وتصحيحية لكبار السن ومرضى ما بعد العمليات باستخدام أجهزة مساعدة مثل Medolight وVentMed BiPAP.",
     eqKicker: "الأجهزة والمستلزمات الطبية",
-    eqTitle: "تجهيز منزلك بالأكسجين والأسرة الطبية بسرعة",
-    eqDesc: "عند حاجة مريضك لجهاز أكسجين أو سرير طبي في البيت، نسهل عليك الأمر بتوفير خيارات للبيع أو التأجير مع التوصيل والتركيب والشرح الكامل لطريقة الاستخدام.",
+    eqTitle: "تجهيز منزلك بالأكسجين والأسرة والأجهزة المساعدة",
+    eqDesc: "نوفر حلولاً متكاملة لرعاية المريض داخل البيت، من أجهزة الأكسجين والأسرة الطبية للبيع أو التأجير، إلى استخدام أجهزة علاجية وتنفسية مساعدة مثل Medolight وVentMed BiPAP.",
     eqPoint1: "أجهزة أكسجين منزلية ومحمولة للبيع والتأجير",
-    eqPoint2: "أسرة طبية كهربائية وفرشات طبية مانعة للتقرحات",
-    eqPoint3: "مستلزمات طبية وتقويمية وتوصيل لعمّان والمحافظات القريبة",
+    eqPoint2: "أسرة طبية كهربائية وفرشات مانعة للتقرحات ومستلزمات تقويمية",
+    eqPoint3: "رعاية مدعومة بأجهزة مساعدة مثل Medolight وVentMed BiPAP",
     eqCta: "اطلب جهازاً طبياً الآن",
-    exKicker: "نشاط وصحة لكبار السن",
-    exTitle: "تمارين رياضية آمنة وممتعة لكبار السن في المنزل",
-    exDesc: "الحركة المنتظمة تحافظ على استقلالية كبير السن وتحسّن مزاجه ونشاطه. نقدم جلسات تمارين منزلية مخصصة حسب قدرة كل شخص وبإشراف داعم ومشجع.",
-    exPoint1: "تمارين مرونة وإطالة خفيفة وآمنة للمفاصل",
-    exPoint2: "تدريبات توازن وتقوية العضلات لتقليل مخاطر السقوط",
+    exKicker: "إعادة التأهيل والنشاط",
+    exTitle: "تمارين تكيفية ومساج علاجي لكبار السن في المنزل",
+    exDesc: "بإشراف متخصص معتمد بشهادة NASM في التدريب التكيفي والتمارين التصحيحية، نقدم جلسات تأهيل بدني ومساج علاجي وتمارين آمنة لكبار السن ومرضى ما بعد العمليات داخل منازلهم.",
+    exPoint1: "تمارين تكيفية وتصحيحية تناسب حالة كل مريض",
+    exPoint2: "جلسات تأهيل بدني ومساج علاجي لما بعد العمليات",
     exPoint3: "تُنفذ بخصوصية تامة وراحة كاملة داخل البيت",
-    exCta: "احجز جلسة تمارين منزلية",
+    exCta: "احجز جلسة تأهيل وتمارين",
+    teamKicker: "الخبرة والقيادة",
+    teamTitle: "الإدارة والكادر القيادي",
+    teamDesc: "شركة الوردة البيضاء للخدمات الطبية والتمريض المنزلي (مسجلة تحت شركة القاق والذيبة ومطر)",
+    t1Name: "أحمد رياض القاق",
+    t1Role: "المدير التنفيذي",
+    t1Bio: "ممرض بخبرة 15 عاماً في التمريض السريري والميداني والمنزلي، حاصل على شهادة NASM في التدريب التكيفي والتمارين التصحيحية.",
+    t2Name: "العقيد المتقاعد عزيزة مطر",
+    t2Role: "المدير العام",
+    t2Bio: "مديرة التمريض السابقة في مدينة الحسين الطبية / الخدمات الطبية الملكية.",
+    t3Name: "رامي إبراهيم",
+    t3Role: "مدير العلاقات العامة ومدير التمريض",
+    t3Bio: "متخصص في العلاج الوريدي والحقن والرعاية التمريضية المنزلية.",
+    teamWa: "واتساب",
     stepsKicker: "خطوات بسيطة",
     stepsTitle: "كيف تصلكم خدمتنا؟",
     step1Title: "حدد الخدمة وموقعك على الخريطة",
@@ -83,8 +99,8 @@ const I18N = {
     step3Desc: "يصلكم الفريق المختص أو الجهاز المطلوب إلى باب البيت في الوقت المتفق عليه مع متابعة مستمرة.",
     bookKicker: "الحجز الذكي ومناطق التغطية",
     bookTitle: "حدد موقعك على الخريطة واحجز زيارتك",
-    bookDesc: "نخدم عمّان، الزرقاء، السلط، ومادبا على مدار 24 ساعة. عند إرسال الطلب سيُرفق رابط موقعك مباشرة ليفتح على Google Maps.",
-    cityAmman: "عمّان (الجبيهة)",
+    bookDesc: "نخدم جميع مناطق عمّان (انطلاقاً من الشميساني)، بالإضافة إلى الزرقاء والسلط ومادبا على مدار 24 ساعة. عند إرسال الطلب سيُرفق رابط موقعك مباشرة ليفتح على Google Maps.",
+    cityAmman: "عمّان (الشميساني)",
     cityZarqa: "الزرقاء",
     citySalt: "السلط",
     cityMadaba: "مادبا",
@@ -95,12 +111,12 @@ const I18N = {
     formTitle: "تفاصيل الطلب",
     formSubtitle: "املأ البيانات وسنحوّل الطلب فوراً إلى رسالة واتساب مرتبة وجاهزة للإرسال.",
     labelService: "نوع الخدمة المطلوبة",
-    optNursing: "تمريض منزلي ومناوبات (8 / 12 / 24 ساعة أو زيارة سريعة)",
+    optNursing: "التمريض المنزلي (مناوبات 8 / 12 / 24 ساعة أو زيارة سريعة)",
     optElderly: "رعاية كبار السن ومرافقة المرضى",
-    optWounds: "العناية بالجروح والحقن والمحاليل والقسطرة",
-    optEquipment: "بيع أو تأجير أجهزة أكسجين / أسرة طبية / مستلزمات",
+    optWounds: "العلاج الوريدي والحقن والعناية بالجروح والقسطرة",
+    optEquipment: "بيع أو تأجير أجهزة أكسجين / أسرة طبية / Medolight / VentMed BiPAP",
     optDoctor: "زيارة طبيب منزلي / علاج طبيعي / سحب عينات مختبر",
-    optExercise: "تمارين رياضية لكبار السن",
+    optExercise: "إعادة التأهيل والمساج العلاجي والتمارين التكيفية",
     labelShift: "نظام التمريض / المدة",
     shiftVisit: "زيارة تمريضية سريعة",
     shift8: "مناوبة 8 ساعات",
@@ -109,8 +125,8 @@ const I18N = {
     labelName: "الاسم",
     phName: "مثال: أحمد علي",
     labelPhone: "رقم الهاتف",
-    labelAddress: "الحي / أقرب معلم / رقم البناية",
-    phAddress: "مثال: الجبيهة – قرب دوار المنهل، عمارة 12",
+    labelAddress: "المنطقة / أقرب معلم / رقم البناية",
+    phAddress: "مثال: الشميساني – قرب شارع الثقافة، عمارة 12",
     labelNotes: "ملاحظات إضافية (اختياري)",
     phNotes: "اذكر حالة المريض باختصار أو نوع الجهاز المطلوب...",
     submitWa: "إرسال الطلب مع الموقع عبر واتساب",
@@ -118,23 +134,24 @@ const I18N = {
     copyOrder: "نسخ ملخص الطلب",
     contactKicker: "المقر الرئيسي والتواصل",
     contactTitle: "تواصل معنا في أي وقت على مدار 24 ساعة",
-    cAddrLabel: "العنوان",
-    cAddrVal: "عمّان – الجبيهة، حي الرشيد، عمارة اللوزي",
-    cPhoneLabel: "الهاتف وواتساب",
+    cAddrLabel: "المقر الرئيسي",
+    cAddrVal: "الشميساني، عمّان، الأردن",
+    cPhoneLabel: "الرقم الرئيسي وواتساب",
     cEmailLabel: "البريد الإلكتروني",
-    cHoursLabel: "أوقات العمل",
-    cHoursVal: "خدمة 24 ساعة طوال أيام الأسبوع",
+    cHoursLabel: "أوقات العمل والترخيص",
+    cHoursVal: "خدمة 24/7 • مرخصة من وزارة الصحة الأردنية",
     cAreasLabel: "مناطق التغطية",
-    cAreasVal: "عمّان · الزرقاء · السلط · مادبا",
+    cAreasVal: "جميع مناطق عمّان · الزرقاء · السلط · مادبا",
     waBtn: "محادثة واتساب",
     directionsBtn: "الاتجاهات على الخريطة",
     footerLinksTitle: "روابط سريعة",
     footerContactTitle: "تواصل مباشر",
-    footerAbout: "رعاية تمريضية وطبية منزلية بإنسانية ومهنية عالية، مع توفير الأجهزة والمستلزمات الطبية في عمّان والزرقاء والسلط ومادبا.",
-    copyright: "© 2026 الوردة البيضاء للخدمات الطبية والتمريض المنزلي. جميع الحقوق محفوظة.",
+    footerLicense: "الشميساني، عمّان • مرخصة من وزارة الصحة الأردنية",
+    footerAbout: "رعاية تمريضية وطبية منزلية بإنسانية ومهنية عالية، مع توفير الأجهزة والمستلزمات الطبية في جميع مناطق عمّان والمحافظات القريبة.",
+    copyright: "© 2026 شركة الوردة البيضاء للخدمات الطبية والتمريض المنزلي (شركة القاق والذيبة ومطر).",
     footerAreas: "نخدم: عمّان · الزرقاء · السلط · مادبا",
     fabWa: "واتساب 24/7",
-    hqPopup: "المقر الرئيسي: الوردة البيضاء (الجبيهة – الرشيد)",
+    hqPopup: "المقر الرئيسي: شركة الوردة البيضاء (الشميساني – عمّان)",
     pinPopup: "موقع الزيارة المختار",
     covInside: (city, km) => `ضمن نطاق التغطية: ${city} (حوالي ${km} كم من المقر الرئيسي)`,
     covOutside: (km) => `خارج النطاق الأساسي (${km} كم من عمّان) — أرسل الطلب وسنؤكد الإمكانية مباشرة`,
@@ -147,59 +164,73 @@ const I18N = {
     toggleLabel: "EN",
   },
   en: {
-    pageTitle: "Al Warda Al Baeda Medical Services & Home Nursing | Amman & Jordan 24/7",
-    pageDesc: "24/7 home nursing and medical services in Amman, Zarqa, As-Salt, and Madaba: nursing shifts (8/12/24h), elderly care, senior exercise sessions, wound care, oxygen concentrators, medical beds, doctor visits, physiotherapy, and lab tests.",
+    pageTitle: "Al Warda Al Baeda Home Nursing & Elderly Care | Shmeisani – Amman 24/7",
+    pageDesc: "Al Warda Al Baeda for Medical Services & Home Nursing (Al-Qaq, Al-Theebeh & Matar Co.) — Licensed by the Jordan Ministry of Health. Based in Shmeisani, Amman, providing 24/7 care across Amman and nearby governorates.",
     skip: "Skip to content",
     brandShort: "Al Warda Al Baeda",
-    brandFull: "Al Warda Al Baeda for Medical Services & Home Nursing",
-    brandTag: "Medical Services & Home Nursing",
+    brandFull: "Al Warda Al Baeda Home Nursing & Elderly Care",
+    brandTag: "Home Nursing & Elderly Care",
     navServices: "Services",
-    navEquipment: "Equipment & Care",
+    navEquipment: "Rehab & Equipment",
+    navTeam: "Leadership",
     navBooking: "Map Booking",
-    navContact: "Location & Contact",
+    navContact: "Contact",
     callNow: "Call Now",
-    heroEyebrow: "Al Warda Al Baeda for Medical Services & Home Nursing",
-    heroTitle: "Trusted home nursing & medical care in the comfort of home",
-    heroLead: "Qualified 24/7 nursing teams caring for patients and seniors, plus oxygen concentrators, medical beds, and home healthcare supplies delivered across Amman, Zarqa, As-Salt, and Madaba.",
+    heroEyebrow: "Licensed by the Jordan Ministry of Health · 24/7 Service",
+    heroTitle: "Al Warda Al Baeda Home Nursing & Elderly Care",
+    heroLead: "Compassionate, specialized home nursing care for seniors and patients in the comfort of their homes, led by experienced clinical management from Shmeisani to every area of Amman and nearby governorates.",
     heroCtaBook: "Book Visit or Equipment on Map",
     heroCtaWa: "WhatsApp Us",
     factHoursLabel: "Availability",
     factHoursVal: "24 Hours / 7 Days",
     factBaseLabel: "Headquarters",
-    factBaseVal: "Al-Jubeiha – Al-Rasheed, Amman",
-    factPhoneLabel: "Direct Phone",
-    heroCaption: "Serving Amman, Zarqa, As-Salt & Madaba",
+    factBaseVal: "Shmeisani, Amman",
+    factPhoneLabel: "Main Line",
+    heroCaption: "Serving all of Amman, Zarqa, As-Salt & Madaba",
     heroCheckArea: "Check your area →",
-    servicesKicker: "Our Medical & Home Services",
-    servicesTitle: "Complete, attentive care delivered to your door",
+    servicesKicker: "Our Medical & Nursing Services",
+    servicesTitle: "Comprehensive 24/7 care inside your home",
     servicesDesc: "Choose a service below to pre-fill the booking form and pin your location on the map.",
     requestService: "Request Service",
-    s1Title: "Home Nursing & Shifts",
-    s1Desc: "Flexible 8, 12, or 24-hour nursing shifts and quick visits for vital signs monitoring, medication, and ongoing recovery care.",
+    s1Title: "Home Nursing (24/7)",
+    s1Desc: "Flexible 8, 12, or 24-hour shifts and quick visits for vital signs monitoring, medication management, wound and bedsore care, and chronic or post-surgical recovery.",
     s2Title: "Elderly Care & Companionship",
-    s2Desc: "Compassionate daily support for seniors and patients with special needs, both at home and during hospital visits.",
-    s3Title: "Wound Care, Injections & IV Therapy",
-    s3Desc: "Professional dressing for surgical wounds, bedsores, and diabetic feet, plus IV/IM injections, IV drips, and catheter care.",
+    s2Desc: "Attentive, dignified daily support for older adults safeguarding both physical comfort and emotional well-being at home and during medical visits.",
+    s3Title: "IV Therapy, Injections & Wound Care",
+    s3Desc: "Injections and intravenous infusions administered under direct supervision of IV-specialized nurses, alongside sterile wound dressing and catheter care.",
     s4Title: "Oxygen & Medical Beds",
-    s4Desc: "Sale and rental of home oxygen concentrators, electric medical beds, and orthopedic recovery equipment with delivery and setup.",
+    s4Desc: "Sale and rental of home oxygen concentrators, electric adjustable medical beds, and orthopedic recovery supplies with delivery and home setup.",
     s5Title: "Home Doctor, Physio & Lab",
     s5Desc: "Coordinated home doctor visits, physical therapy rehabilitation sessions, and at-home laboratory sample collection.",
-    s6Title: "Senior Fitness & Exercises",
-    s6Desc: "Guided, gentle movement and exercise sessions tailored for older adults to maintain mobility, balance, and daily energy.",
+    s6Title: "Rehabilitation & Adaptive Exercise",
+    s6Desc: "Physical rehabilitation, therapeutic massage, and adaptive corrective exercises for seniors and post-op patients using assistive devices such as Medolight and VentMed BiPAP.",
     eqKicker: "Medical Equipment & Supplies",
-    eqTitle: "Fast setup for oxygen and medical beds at home",
-    eqDesc: "When a loved one needs oxygen therapy or a medical bed at home, we provide sale and rental options with prompt delivery, installation, and clear guidance.",
+    eqTitle: "Oxygen, medical beds & assistive recovery devices",
+    eqDesc: "Complete in-home equipment solutions, from oxygen concentrators and medical beds for sale or rent to supportive therapy and respiratory devices such as Medolight and VentMed BiPAP.",
     eqPoint1: "Home & portable oxygen concentrators for sale or rent",
-    eqPoint2: "Electric adjustable medical beds & anti-bedsore mattresses",
-    eqPoint3: "Orthopedic & medical supplies delivered across our coverage areas",
+    eqPoint2: "Electric medical beds, anti-bedsore mattresses & orthopedic supplies",
+    eqPoint3: "Supportive care devices including Medolight and VentMed BiPAP",
     eqCta: "Request Medical Equipment",
-    exKicker: "Active Senior Living",
-    exTitle: "Safe, uplifting home exercises for older adults",
-    exDesc: "Consistent gentle movement helps seniors stay independent and energized. We offer tailored at-home exercise sessions adapted to each individual’s comfort and ability.",
-    exPoint1: "Gentle flexibility and joint-friendly stretching routines",
-    exPoint2: "Balance and light strength exercises to lower fall risk",
-    exPoint3: "Conducted privately and comfortably right inside the home",
-    exCta: "Book a Senior Exercise Session",
+    exKicker: "Rehabilitation & Active Aging",
+    exTitle: "Adaptive exercise & therapeutic massage at home",
+    exDesc: "Guided by a NASM-certified specialist in adaptive training and corrective exercise, we deliver safe rehabilitation sessions, therapeutic massage, and senior fitness programs inside the home.",
+    exPoint1: "Adaptive & corrective exercises tailored to each patient",
+    exPoint2: "Rehabilitation and therapeutic massage for post-surgery recovery",
+    exPoint3: "Conducted privately and comfortably right inside your home",
+    exCta: "Book a Rehab & Exercise Session",
+    teamKicker: "Experience & Leadership",
+    teamTitle: "Management & Clinical Leadership",
+    teamDesc: "Al Warda Al Baeda for Medical Services & Home Nursing (registered under Al-Qaq, Al-Theebeh & Matar Co.)",
+    t1Name: "Ahmad Riyad Al-Qaq",
+    t1Role: "Chief Executive Officer",
+    t1Bio: "Nurse with 15 years of clinical, field, and home nursing experience; NASM-certified in adaptive training and corrective exercise.",
+    t2Name: "Ret. Col. Aziza Matar",
+    t2Role: "General Manager",
+    t2Bio: "Former Director of Nursing at King Hussein Medical City / Royal Medical Services.",
+    t3Name: "Rami Ibrahim",
+    t3Role: "PR & Nursing Director",
+    t3Bio: "Specialist in IV therapy, injections, and home nursing care.",
+    teamWa: "WhatsApp",
     stepsKicker: "Simple Process",
     stepsTitle: "How to arrange care",
     step1Title: "Pick your service & drop a map pin",
@@ -210,8 +241,8 @@ const I18N = {
     step3Desc: "Our nurses or delivery team arrive at the scheduled time with continuous follow-up support.",
     bookKicker: "Smart Map Booking",
     bookTitle: "Pin your location & request a visit",
-    bookDesc: "We cover Amman, Zarqa, As-Salt, and Madaba 24/7. Submitting your form attaches a direct Google Maps link for the exact pin.",
-    cityAmman: "Amman (Al-Jubeiha)",
+    bookDesc: "Serving all of Amman (from Shmeisani), plus Zarqa, As-Salt, and Madaba 24/7. Submitting your form attaches a direct Google Maps link to the exact pin.",
+    cityAmman: "Amman (Shmeisani)",
     cityZarqa: "Zarqa",
     citySalt: "As-Salt",
     cityMadaba: "Madaba",
@@ -222,12 +253,12 @@ const I18N = {
     formTitle: "Request Details",
     formSubtitle: "Fill in a few details to prepare a ready-to-send WhatsApp message.",
     labelService: "Service Needed",
-    optNursing: "Home nursing & shifts (8 / 12 / 24h or quick visit)",
+    optNursing: "Home nursing (8 / 12 / 24h shifts or quick visit)",
     optElderly: "Elderly care & companionship",
-    optWounds: "Wound care, injections, IV drips & catheter care",
-    optEquipment: "Oxygen concentrator / medical bed / supplies (sale or rent)",
+    optWounds: "IV therapy, injections, wound dressing & catheter care",
+    optEquipment: "Oxygen / medical bed / Medolight / VentMed BiPAP",
     optDoctor: "Home doctor / physiotherapy / lab tests",
-    optExercise: "Senior fitness & guided home exercises",
+    optExercise: "Rehabilitation, therapeutic massage & adaptive exercise",
     labelShift: "Nursing Schedule",
     shiftVisit: "Quick nursing visit",
     shift8: "8-hour shift",
@@ -237,7 +268,7 @@ const I18N = {
     phName: "e.g. Ahmad Ali",
     labelPhone: "Phone Number",
     labelAddress: "Area / Landmark / Building",
-    phAddress: "e.g. Al-Jubeiha, near Al-Manhal Circle, Bldg 12",
+    phAddress: "e.g. Shmeisani, near Culture St., Bldg 12",
     labelNotes: "Additional Notes (optional)",
     phNotes: "Brief patient condition or specific equipment needed...",
     submitWa: "Send Request & Location via WhatsApp",
@@ -245,23 +276,24 @@ const I18N = {
     copyOrder: "Copy Summary",
     contactKicker: "Headquarters & Contact",
     contactTitle: "Reach us anytime — open 24/7",
-    cAddrLabel: "Address",
-    cAddrVal: "Amman – Al-Jubeiha, Al-Rasheed, Al-Lawzi Building",
-    cPhoneLabel: "Phone & WhatsApp",
+    cAddrLabel: "Headquarters",
+    cAddrVal: "Shmeisani, Amman, Jordan",
+    cPhoneLabel: "Main Line & WhatsApp",
     cEmailLabel: "Email",
-    cHoursLabel: "Working Hours",
-    cHoursVal: "Open 24 hours, 7 days a week",
+    cHoursLabel: "Hours & Licensing",
+    cHoursVal: "24/7 Service • Licensed by Jordan Ministry of Health",
     cAreasLabel: "Coverage Areas",
-    cAreasVal: "Amman · Zarqa · As-Salt · Madaba",
+    cAreasVal: "All Amman Areas · Zarqa · As-Salt · Madaba",
     waBtn: "WhatsApp Chat",
     directionsBtn: "Get Directions",
     footerLinksTitle: "Quick Links",
     footerContactTitle: "Direct Contact",
-    footerAbout: "Compassionate, professional home nursing and medical services, plus oxygen and medical equipment across Amman, Zarqa, As-Salt, and Madaba.",
-    copyright: "© 2026 Al Warda Al Baeda for Medical Services & Home Nursing. All rights reserved.",
+    footerLicense: "Shmeisani, Amman • Licensed by Jordan Ministry of Health",
+    footerAbout: "Compassionate, professional home nursing and medical services, plus oxygen and supportive medical equipment across Amman and nearby governorates.",
+    copyright: "© 2026 Al Warda Al Baeda for Medical Services & Home Nursing (Al-Qaq, Al-Theebeh & Matar Co.).",
     footerAreas: "Serving: Amman · Zarqa · As-Salt · Madaba",
     fabWa: "WhatsApp 24/7",
-    hqPopup: "HQ: Al Warda Al Baeda (Al-Jubeiha – Al-Rasheed)",
+    hqPopup: "HQ: Al Warda Al Baeda (Shmeisani, Amman)",
     pinPopup: "Selected Visit Location",
     covInside: (city, km) => `Within coverage area: ${city} (~${km} km from HQ)`,
     covOutside: (km) => `Outside primary zones (${km} km from Amman) — send your request and we will confirm availability`,
@@ -365,7 +397,6 @@ function initMap() {
     attribution: "&copy; OpenStreetMap",
   }).addTo(map);
 
-  // Draw subtle coverage circles for Amman, Zarqa, As-Salt, Madaba
   SERVICE_HUBS.forEach((hub) => {
     L.circle([hub.lat, hub.lng], {
       radius: hub.radiusKm * 1000,
@@ -439,7 +470,7 @@ function getOrderSummary() {
 
   if (currentLang === "ar") {
     const lines = [
-      "السلام عليكم، أرغب بطلب خدمة من الوردة البيضاء للخدمات الطبية والتمريض المنزلي:",
+      "السلام عليكم، أرغب بطلب خدمة من شركة الوردة البيضاء للتمريض المنزلي ورعاية كبار السن:",
       `• الخدمة: ${serviceText}`,
     ];
     if (shiftText) lines.push(`• النظام/المدة: ${shiftText}`);
@@ -453,7 +484,7 @@ function getOrderSummary() {
   }
 
   const lines = [
-    "Hello, I would like to request a service from Al Warda Al Baeda Medical Services & Home Nursing:",
+    "Hello, I would like to request a service from Al Warda Al Baeda Home Nursing & Elderly Care:",
     `• Service: ${serviceText}`,
   ];
   if (shiftText) lines.push(`• Schedule: ${shiftText}`);
@@ -504,7 +535,6 @@ function applyLanguage(lang) {
 }
 
 function initInteractions() {
-  // Sticky header shadow
   const header = document.getElementById("site-header");
   window.addEventListener(
     "scroll",
@@ -514,7 +544,6 @@ function initInteractions() {
     { passive: true }
   );
 
-  // Mobile menu
   const menuBtn = document.getElementById("menu-toggle");
   const nav = document.getElementById("site-nav");
   menuBtn.addEventListener("click", () => {
@@ -528,12 +557,10 @@ function initInteractions() {
     });
   });
 
-  // Language toggle
   document.getElementById("lang-toggle").addEventListener("click", () => {
     applyLanguage(currentLang === "ar" ? "en" : "ar");
   });
 
-  // Service cards & spotlights pre-selection
   document.querySelectorAll("[data-select-service]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const val = btn.getAttribute("data-select-service");
@@ -547,7 +574,6 @@ function initInteractions() {
 
   document.getElementById("service-select").addEventListener("change", updateShiftVisibility);
 
-  // City chips
   document.querySelectorAll(".city-chip").forEach((chip) => {
     chip.addEventListener("click", () => {
       const hub = SERVICE_HUBS.find((h) => h.key === chip.dataset.city);
@@ -555,7 +581,6 @@ function initInteractions() {
     });
   });
 
-  // Geolocation
   document.getElementById("locate-btn").addEventListener("click", () => {
     if (!navigator.geolocation) {
       showToast(t("locError"));
@@ -574,25 +599,22 @@ function initInteractions() {
     );
   });
 
-  // Booking submit -> WhatsApp
   document.getElementById("booking-form").addEventListener("submit", (e) => {
     e.preventDefault();
     const message = encodeURIComponent(getOrderSummary());
     window.open(`https://wa.me/${PHONE_INTL}?text=${message}`, "_blank", "noopener,noreferrer");
   });
 
-  // Email summary
   document.getElementById("email-order-btn").addEventListener("click", () => {
     const subject = encodeURIComponent(
       currentLang === "ar"
-        ? "طلب خدمة - الوردة البيضاء للخدمات الطبية والتمريض المنزلي"
+        ? "طلب خدمة - شركة الوردة البيضاء للتمريض المنزلي"
         : "Service Request - Al Warda Al Baeda Home Nursing"
     );
     const body = encodeURIComponent(getOrderSummary());
     window.location.href = `mailto:${EMAIL_ADDR}?subject=${subject}&body=${body}`;
   });
 
-  // Copy summary
   document.getElementById("copy-order-btn").addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(getOrderSummary());
@@ -602,7 +624,6 @@ function initInteractions() {
     }
   });
 
-  // Reveal on scroll
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
