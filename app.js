@@ -6,7 +6,6 @@
 
 const PHONE_MAIN = "962799456382";
 const PHONE_PSYCH = "962772311193";
-const PHONE_EQUIP = "962777427166";
 const EMAIL_ADDR = "alwarda.hnc@gmail.com";
 
 // Shmeisani (near The Specialty Hospital), Amman HQ
@@ -160,7 +159,7 @@ const I18N = {
     optEquipment: "تأجير أو بيع أجهزة وأسطوانات أكسجين / أسرة طبية / Medolight / VentMed BiPAP",
     optDoctor: "زيارة طبيب منزلي / علاج طبيعي / سحب عينات مختبر",
     psychFormNote: "يُحوَّل طلب العلاج النفسي مباشرة وبسرّية تامة إلى الرقم المخصّص للحجوزات النفسية: 0772311193.",
-    equipFormNote: "لتوصيل وتركيب الأجهزة الطبية بسرعة يمكنك أيضاً الاتصال مباشرة على خط الأجهزة: 0777427166.",
+    equipFormNote: "لتوصيل وتركيب الأجهزة الطبية بسرعة يمكنك أيضاً الاتصال مباشرة على الرقم: 0799456382.",
     labelShift: "نظام التمريض / المدة",
     shiftVisit: "زيارة تمريضية سريعة",
     shift8: "مناوبة 8 ساعات",
@@ -181,7 +180,7 @@ const I18N = {
     contactTitle: "تواصل معنا في أي وقت على مدار 24 ساعة",
     cAddrLabel: "المقر الرئيسي",
     cAddrVal: "الشميساني – قرب المستشفى التخصصي، عمّان، الأردن",
-    cPhoneLabel: "الرقم الرئيسي وخط الأجهزة",
+    cPhoneLabel: "الرقم الرئيسي وواتساب والأجهزة",
     cPsychLabel: "حجز العلاج النفسي المنزلي (سرّية تامة)",
     cEmailLabel: "البريد الإلكتروني",
     cHoursLabel: "أوقات العمل والترخيص",
@@ -346,7 +345,7 @@ const I18N = {
     optEquipment: "Oxygen concentrator / cylinder / medical bed / Medolight / BiPAP",
     optDoctor: "Home doctor / physiotherapy / lab tests",
     psychFormNote: "Psychiatry requests go directly and confidentially to our dedicated booking line: 0772311193.",
-    equipFormNote: "For fast medical equipment delivery and setup, you can also call our equipment line directly: 0777427166.",
+    equipFormNote: "For fast medical equipment delivery and setup, you can also call our main line directly: 0799456382.",
     labelShift: "Nursing Schedule",
     shiftVisit: "Quick nursing visit",
     shift8: "8-hour shift",
@@ -367,7 +366,7 @@ const I18N = {
     contactTitle: "Reach us anytime — open 24/7",
     cAddrLabel: "Headquarters",
     cAddrVal: "Shmeisani – near The Specialty Hospital, Amman, Jordan",
-    cPhoneLabel: "Main Line & Equipment Line",
+    cPhoneLabel: "Main Line, WhatsApp & Equipment",
     cPsychLabel: "Home Psychiatry Booking (Confidential)",
     cEmailLabel: "Email",
     cHoursLabel: "Hours & Licensing",
